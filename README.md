@@ -4,15 +4,19 @@ Repository publik resmi khusus **rilis APK `asistenSentuh Android`** untuk mendu
 
 *(Source code dan catatan teknis dikelola terpisah di repository private.)*
 
-## Unduh Versi Terbaru (`v2.2.2-android.9`)
-- **Download langsung**: [`releases/asistenSentuh-v2.2.2-android.9-debug.apk`](https://github.com/RajuLaini/asistenSentuh-android-releases/raw/main/releases/asistenSentuh-v2.2.2-android.9-debug.apk)
+## Unduh Versi Terbaru (`v2.2.2-android.10`)
+- **Download langsung**: [`releases/asistenSentuh-v2.2.2-android.10-debug.apk`](https://github.com/RajuLaini/asistenSentuh-android-releases/raw/main/releases/asistenSentuh-v2.2.2-android.10-debug.apk)
 - **Halaman rilis**: [Releases](https://github.com/RajuLaini/asistenSentuh-android-releases/releases)
 
-## Apa yang Baru di `v2.2.2-android.9`
-- **Perbaikan permanen TTS internal & Proxy TTS**: auto-timeout `5 detik`, deteksi otomatis `speak()` gagal/mati + retry 1×, `shutdown()` bersih saat gagal init, retry otomatis `downstream` di `ProxyTtsService`, **default Volume Aksesibilitas** (seimbang dengan TalkBack), tombol **Tes / Restart TTS Internal** di tab **Input**, serta dialog `Ctrl + F7`/`F8` selalu bersuara lewat TTS.
-- **Peningkatan `Ctrl + F7` (Mode + Pukulan `t`)**: tekan **`Tab`** di pemilih mode untuk mengatur jumlah pukulan `t` (opsional; bila tidak diubah tetap default).
-- **Shortcut baru `Ctrl + Shift + F12`**: mengucapkan waktu saat ini serta persentase baterai & status pengisian daya.
-- **Fitur baru `Ctrl + F12` (Kalkulator Mandiri)**: dialog melayang TTS mandiri dengan riwayat persisten (`Enter` hitung, panah atas/bawah riwayat, `Ctrl+C/V/L/A`, `Esc` kembali ke game).
+## Apa yang Baru di `v2.2.2-android.10`
+- **Deteksi Otomatis Selesai Kerja Mode 4 (`MetalWithHammer`)**: mengenali kalimat *"Pekerjaannya selesai dan tidak ada lagi yang perlu dikerjakan. Simpan palu, atau ambil potongan berikutnya di tangan satunya."* (via Sensor Teks Aksesibilitas atau Proxy TTS), langsung menghentikan pukulan `t`, melewati tahan pojok `3`, lalu mengambil metal baru sesuai sisa perulangan.
+- **Konsistensi Sensor & Anti-Race**: mengaktifkan salah satu opsi sensor (Aksesibilitas atau Teruskan Proxy TTS) langsung mengaktifkan deteksi Mode 4 & batas item; ditambah proteksi `@Synchronized` dan jeda aman `4 detik` untuk kalimat kedua.
+
+## Perubahan Sebelumnya (`v2.2.2-android.9`)
+- **Perbaikan permanen TTS internal & Proxy TTS**: auto-timeout `5 detik`, deteksi otomatis `speak()` gagal/mati + retry 1×, `shutdown()` bersih saat gagal init, retry otomatis `downstream` di `ProxyTtsService`, **default Volume Aksesibilitas**, tombol **Tes / Restart TTS Internal**, dan dialog `Ctrl + F7`/`F8` selalu bersuara lewat TTS.
+- **Peningkatan `Ctrl + F7` (Mode + Pukulan `t`)**: tekan **`Tab`** di pemilih mode untuk mengatur jumlah pukulan `t`.
+- **Shortcut baru `Ctrl + Shift + F12`**: mengucapkan waktu saat ini & persentase baterai.
+- **Fitur baru `Ctrl + F12` (Kalkulator Mandiri)**: dialog melayang TTS mandiri dengan riwayat persisten.
 
 ## Panduan Singkat
 1. Install APK (bila Android 13+ mengunci izin Aksesibilitas: **Info Aplikasi → ⋮ → Izinkan setelan terbatas**).
