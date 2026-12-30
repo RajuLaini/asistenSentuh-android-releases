@@ -4,11 +4,14 @@ Repository publik resmi khusus **rilis APK `asistenSentuh Android`** untuk mendu
 
 *(Source code dan catatan teknis dikelola terpisah di repository private.)*
 
-## Unduh Versi Terbaru (`v2.2.2-android.10`)
-- **Download langsung**: [`releases/asistenSentuh-v2.2.2-android.10-debug.apk`](https://github.com/RajuLaini/asistenSentuh-android-releases/raw/main/releases/asistenSentuh-v2.2.2-android.10-debug.apk)
+## Unduh Versi Terbaru (`v2.2.2-android.11`)
+- **Download langsung**: [`releases/asistenSentuh-v2.2.2-android.11-debug.apk`](https://github.com/RajuLaini/asistenSentuh-android-releases/raw/main/releases/asistenSentuh-v2.2.2-android.11-debug.apk)
 - **Halaman rilis**: [Releases](https://github.com/RajuLaini/asistenSentuh-android-releases/releases)
 
-## Apa yang Baru di `v2.2.2-android.10`
+## Apa yang Baru di `v2.2.2-android.11`
+- **Tambahan Indikasi Selesai Kerja Mode 4 (`MetalWithHammer`)**: menambahkan deteksi kalimat *"kamu nggak bisa menggabungkan tangan kosong dengan batu"* tanpa menghapus indikasi yang sudah ada sebelumnya, sehingga macro langsung berhenti memukul `t` dan mengambil potongan berikutnya sesuai sisa perulangan.
+
+## Perubahan Sebelumnya (`v2.2.2-android.10`)
 - **Deteksi Otomatis Selesai Kerja Mode 4 (`MetalWithHammer`)**: mengenali kalimat *"Pekerjaannya selesai dan tidak ada lagi yang perlu dikerjakan. Simpan palu, atau ambil potongan berikutnya di tangan satunya."* (via Sensor Teks Aksesibilitas atau Proxy TTS), langsung menghentikan pukulan `t`, melewati tahan pojok `3`, lalu mengambil metal baru sesuai sisa perulangan.
 - **Konsistensi Sensor & Anti-Race**: mengaktifkan salah satu opsi sensor (Aksesibilitas atau Teruskan Proxy TTS) langsung mengaktifkan deteksi Mode 4 & batas item; ditambah proteksi `@Synchronized` dan jeda aman `4 detik` untuk kalimat kedua.
 
