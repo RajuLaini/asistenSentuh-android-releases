@@ -1,12 +1,12 @@
 {
   "addonName": "asistenSentuh",
-  "version": "2.3.1",
-  "tag": "nvda-v2.3.1",
-  "downloadUrl": "https://raw.githubusercontent.com/RajuLaini/asistenSentuh-android-releases/main/nvda/asistenSentuh-2.3.1.nvda-addon",
-  "sha256": "62f439fb164b64174ffa38f7e3ba5adc53f20955053ff1c13708e39dc7b4163c",
-  "sizeBytes": 23544,
+  "version": "2.3.2",
+  "tag": "nvda-v2.3.2",
+  "downloadUrl": "https://raw.githubusercontent.com/RajuLaini/asistenSentuh-android-releases/main/nvda/asistenSentuh-2.3.2.nvda-addon",
+  "sha256": "9bf29ec8b34ca1557d50ed6b1d6bb9907737c120b91de159c7060658e003d823",
+  "sizeBytes": 23777,
   "minimumNVDAVersion": "2022.1.0",
   "lastTestedNVDAVersion": "2026.1.0",
-  "releasedAt": "2026-12-30T18:40:08Z",
-  "changelog": "### Ditambahkan\n- **Tambahan Indikator Selesai Mode 4**: Menambahkan deteksi kalimat **`\"kamu nggak bisa menggabungkan tangan kosong dengan batu\"`** pada `_HAND_STATUS_RE` dan `_check_left_hand_empty()` sehingga macro langsung menganggap pekerjaan selesai dan lanjut mengambil item berikutnya sesuai perulangan. Seluruh indikator yang sudah ada (`\"the work is done\"`, `\"nothing left to work on\"`, `\"pekerjaan selesai\"`, `\"nothing in/on your left hand\"`, `\"tidak ada apa-apa di tangan kiri\"`, dll.) tetap dipertahankan."
+  "releasedAt": "2026-12-31T15:46:19Z",
+  "changelog": "### Ditambahkan\n- **Tambahan Indikator Selesai Mode 4**: Menambahkan deteksi kalimat **`\"you can't combine nothing with pointed stone\"`** (mendukung apostrof lurus `'` maupun melengkung `’`) pada `_HAND_STATUS_RE` dan `_check_left_hand_empty()` sehingga macro langsung menganggap pekerjaan selesai dan lanjut mengambil item berikutnya sesuai perulangan. Seluruh indikator yang sudah ada (`\"the work is done\"`, `\"nothing left to work on\"`, `\"pekerjaan selesai\"`, `\"kamu nggak bisa menggabungkan tangan kosong dengan batu\"`, `\"nothing in/on your left hand\"`, `\"tidak ada apa-apa di tangan kiri\"`, dll.) tetap dipertahankan."
 }
